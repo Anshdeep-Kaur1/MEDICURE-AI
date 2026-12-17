@@ -1,0 +1,12 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0
+pydantic>=2.6
+PyJWT>=2.8
+python-dotenv>=1.0
+python-multipart>=0.0.9   # needed for image upload (/scanner/analyze)
+httpx>=0.27               # Gemini calls + tests
+tzdata>=2024.1            # timezone data (needed on Windows)
+# psycopg2-binary>=2.9    # uncomment when using PostgreSQL
+# paddlepaddle / paddleocr # optional: real OCR for /scanner/analyze (heavy install)
+pytest>=8.0

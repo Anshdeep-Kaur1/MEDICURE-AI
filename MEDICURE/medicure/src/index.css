@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+}
+body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;-webkit-font-smoothing:antialiased}::selection{background:#dbe8ff;color:#1d4ed8}
